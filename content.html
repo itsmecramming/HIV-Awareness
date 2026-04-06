@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infographics & Knowledge | Healing Beyond Stigma</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/jpeg" href="images/logo.jpg" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon"><img src="images/logo.jpg" alt="Healing Beyond Stigma Logo"></div>
+        <span>Healing Beyond Stigma</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="content.html" class="active">Content</a></li>
+        <li><a href="authors.html">About Authors</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <nav class="mobile-nav" id="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="content.html">Content & Infographics</a>
+    <a href="authors.html">About Authors</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="content-hero">
+    <div class="container">
+      <span class="hero-badge reveal">Educational Content</span>
+      <h1 class="reveal reveal-delay-1">Understanding HIV/AIDS</h1>
+      <p class="hero-description reveal reveal-delay-2" style="margin: 0 auto;">
+        Explore our comprehensive guide. Knowledge empowers us to protect ourselves, support others, and dismantle stigma.
+      </p>
+    </div>
+  </header>
+
+  <!-- Main Content Wrap -->
+  <main class="container" style="padding-bottom: 5rem;">
+    
+    <!-- Navigation Tabs -->
+    <div class="tab-nav reveal reveal-delay-3" role="tablist">
+      <button class="tab-btn active" data-target="tab-about" role="tab" aria-selected="true" id="tabbed-about-btn">🩺 About HIV/AIDS</button>
+      <button class="tab-btn" data-target="tab-transmission" role="tab" aria-selected="false" id="tabbed-trans-btn">🔄 Transmission</button>
+      <button class="tab-btn" data-target="tab-prevention" role="tab" aria-selected="false" id="tabbed-prev-btn">🛡️ Prevention</button>
+      <button class="tab-btn" data-target="tab-testing" role="tab" aria-selected="false" id="tabbed-test-btn">🩸 Testing & Treatment</button>
+      <button class="tab-btn" data-target="tab-myths" role="tab" aria-selected="false" id="tabbed-myths-btn">❌ Myths vs Facts</button>
+    </div>
+
+    <!-- Section: ABOUT HIV/AIDS -->
+    <div class="tab-content active" id="tab-about" role="tabpanel" aria-labelledby="tabbed-about-btn">
+      <div class="cards-grid-2">
+        <div class="info-card">
+          <div class="info-card-header">
+            <div class="info-card-icon">🦠</div>
+            <h3>What is HIV?</h3>
+          </div>
+          <p><strong>HIV (Human Immunodeficiency Virus)</strong> is a virus that attacks the body’s immune system. If left untreated, it can severely weaken a person's ability to fight off infections and disease.</p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-card-header">
+            <div class="info-card-icon">⚠️</div>
+            <h3>What is AIDS?</h3>
+          </div>
+          <p><strong>AIDS (Acquired Immunodeficiency Syndrome)</strong> is the late stage of HIV infection that occurs when the body’s immune system is badly damaged because of the virus.</p>
+        </div>
+      </div>
+
+      <div class="info-card mt-3">
+        <h3>Key Facts</h3>
+        <ul class="checklist mt-2">
+          <li><div class="check-icon">✓</div> <strong>Not a death sentence:</strong> Medical advancements have transformed HIV into a manageable chronic condition.</li>
+          <li><div class="check-icon">✓</div> <strong>Long, healthy lives:</strong> People with HIV can live long, healthy lives with proper treatment.</li>
+          <li><div class="check-icon">✓</div> <strong>Highly preventable:</strong> Using evidence-based prevention tools effectively stops transmission.</li>
+        </ul>
+      </div>
+
+      <!-- Infographic Embed -->
+      <div class="infographic-embed mt-4 text-center" style="background:#FFF0F7; padding:2rem; display:flex; flex-direction:column; gap:2rem;">
+        <div>
+          <p class="section-label">Original Infographic - Page 1</p>
+          <img src="infographic%20pics/HIV%20AIDS%20LEAFLET_page-0001.jpg" alt="HIV/AIDS Infographic Page 1" style="max-width: 100%; border-radius: 8px; box-shadow: var(--shadow-sm);">
+        </div>
+        <div>
+          <p class="section-label">Original Infographic - Page 2</p>
+          <img src="infographic%20pics/HIV%20AIDS%20LEAFLET_page-0002.jpg" alt="HIV/AIDS Infographic Page 2" style="max-width: 100%; border-radius: 8px; box-shadow: var(--shadow-sm);">
+        </div>
+      </div>
+    </div>
+
+    <!-- Section: TRANSMISSION -->
+    <div class="tab-content" id="tab-transmission" role="tabpanel" aria-labelledby="tabbed-trans-btn">
+      <div class="section-title text-center mt-3 mb-4">
+        <h2>How Can HIV Be Transmitted?</h2>
+        <p class="section-subtitle">HIV is transmitted only through specific bodily fluids under specific conditions.</p>
+      </div>
+
+      <div class="cards-grid-2">
+        <div class="info-card">
+          <ul class="checklist">
+            <li><div class="check-icon">🩸</div> <strong>Unprotected Sexual Contact:</strong> Vaginal or anal sex without condoms or PrEP.</li>
+            <li><div class="check-icon">💉</div> <strong>Sharing Needles:</strong> Sharing needles, syringes, or other drug injection equipment.</li>
+            <li><div class="check-icon">🤱</div> <strong>Mother to Child:</strong> During childbirth, pregnancy, or breastfeeding (preventable with medical care).</li>
+            <li><div class="check-icon">🏥</div> <strong>Blood Transfusions:</strong> In rare cases where blood is not properly screened.</li>
+          </ul>
+        </div>
+
+        <div class="callout-box" style="margin: 0;">
+          <h3>Remember!</h3>
+          <p>HIV is a fragile virus and does not survive long outside the human body. That's why everyday casual contact carries <strong>ZERO risk</strong> of transmission.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section: PREVENTION -->
+    <div class="tab-content" id="tab-prevention" role="tabpanel" aria-labelledby="tabbed-prev-btn">
+      <div class="section-title text-center mt-3 mb-4">
+        <h2>Protect Yourself & Others</h2>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-item">
+          <button class="accordion-header active">
+            Protect Yourself
+            <div class="accordion-icon">+</div>
+          </button>
+          <div class="accordion-body open">
+            <div class="accordion-body-inner">
+              <ul class="checklist">
+                <li><div class="check-icon">✓</div> Use condoms consistently and correctly every time you have sex.</li>
+                <li><div class="check-icon">✓</div> Get tested regularly to know your status.</li>
+                <li><div class="check-icon">✓</div> Never share needles, syringes, or sharp objects.</li>
+                <li><div class="check-icon">✓</div> Take PrEP (Pre-Exposure Prophylaxis) if you are at high risk.</li>
+                <li><div class="check-icon">✓</div> Ensure blood is screened before any transfusion.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header">
+            Protect Others
+            <div class="accordion-icon">+</div>
+          </button>
+          <div class="accordion-body">
+            <div class="accordion-body-inner">
+              <ul class="checklist">
+                <li><div class="check-icon">✓</div> Know your HIV status through regular testing.</li>
+                <li><div class="check-icon">✓</div> If HIV-positive, start and stay on ART (Antiretroviral Therapy).</li>
+                <li><div class="check-icon">✓</div> Communicate openly and honestly with partners.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section: TESTING & TREATMENT -->
+    <div class="tab-content" id="tab-testing" role="tabpanel" aria-labelledby="tabbed-test-btn">
+      <div class="cards-grid-2 mt-3">
+        <!-- Testing -->
+        <div class="info-card" style="border-top: 4px solid var(--pink-accent);">
+          <h2>Getting Tested</h2>
+          <p>Getting tested is the only way to know for sure if you have HIV.</p>
+          <ul class="checklist mt-3">
+            <li><div class="check-icon">✓</div> <strong>Who?</strong> Everyone should get tested at least once, and more frequently if at higher risk.</li>
+            <li><div class="check-icon">✓</div> <strong>How?</strong> Testing is quick, confidential, and often free at local clinics.</li>
+            <li><div class="check-icon">✓</div> <strong>Why?</strong> Early detection allows for prompt treatment, protecting your immune system and preventing transmission.</li>
+          </ul>
+        </div>
+
+        <!-- Treatment -->
+        <div class="info-card" style="border-top: 4px solid var(--pink-vivid);">
+          <h2>Treatment (ART)</h2>
+          <p>While there is no cure for HIV, <strong>Antiretroviral Therapy (ART)</strong> is highly effective at controlling the virus.</p>
+          <div class="art-steps">
+            <div class="art-step">
+              <div class="art-step-num">1</div>
+              <div class="art-step-content">
+                <h5>Controls the Virus</h5>
+                <p>ART stops HIV from multiplying, reducing the viral load.</p>
+              </div>
+            </div>
+            <div class="art-step">
+              <div class="art-step-num">2</div>
+              <div class="art-step-content">
+                <h5>Protects Health</h5>
+                <p>Allows the immune system to recover and keeps bodies healthy.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- U=U Banner -->
+      <div class="text-center mt-4">
+        <div class="uu-badge" data-tooltip="Undetectable equals Untransmittable">
+          U=U (Undetectable = Untransmittable)
+        </div>
+        <p style="font-size: 1.1rem; max-width: 700px; margin: 0 auto; color: var(--pink-deep); font-weight: 600;">
+          If a person's viral load is undetectable thanks to ART, they CANNOT transmit HIV through sex.
+        </p>
+      </div>
+    </div>
+
+    <!-- Section: MYTHS VS FACTS -->
+    <div class="tab-content" id="tab-myths" role="tabpanel" aria-labelledby="tabbed-myths-btn">
+      <div class="text-center mt-3 mb-4">
+        <h2>Busting HIV Myths</h2>
+        <p class="section-subtitle">Stigma thrives on misinformation. Let's clear up exactly how HIV is NOT spread.</p>
+      </div>
+
+      <div class="cards-grid-2">
+        <div class="myth-card">
+          <span class="myth-label">Myth busted</span>
+          <h3>Physical Contact</h3>
+          <p>HIV is NOT spread by hugging, kissing, shaking hands, or general touching.</p>
+        </div>
+        <div class="myth-card">
+          <span class="myth-label">Myth busted</span>
+          <h3>Food & Drink</h3>
+          <p>HIV is NOT spread by sharing food, plates, cups, or utensils.</p>
+        </div>
+        <div class="myth-card">
+          <span class="myth-label">Myth busted</span>
+          <h3>Environment</h3>
+          <p>HIV is NOT spread by using public toilets, swimming pools, or drinking fountains.</p>
+        </div>
+        <div class="myth-card">
+          <span class="myth-label">Myth busted</span>
+          <h3>Insects</h3>
+          <p>HIV is NOT spread by mosquito or insect bites.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Support Section -->
+  <section id="support" class="alt-bg" style="padding: 5rem 0;">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Get Help</span>
+        <h2 class="section-title">Where to Find Resources</h2>
+        <p class="section-subtitle">You are not alone. Support, testing, and treatment centers are ready to help with confidentiality and care.</p>
+      </div>
+
+      <div class="resources-grid mt-4">
+        <div class="resource-card">
+          <div class="resource-icon">🏥</div>
+          <h4>Local Clinics & Hospitals</h4>
+          <p>Visit your local government health center or specialized STD/HIV clinics for free or subsidized testing and counseling.</p>
+        </div>
+        
+        <div class="resource-card">
+          <div class="resource-icon">🎗️</div>
+          <h4>Support Organizations</h4>
+          <p>Organizations provide community support, counseling, and peer groups for people living with HIV and their families.</p>
+        </div>
+
+        <div class="resource-card">
+          <div class="resource-icon">📞</div>
+          <h4>Helplines & Online Resources</h4>
+          <p>Confidential hotlines are available 24/7. Use national and local directories to find an operator who can guide you.</p>
+        </div>
+      </div>
+
+      <!-- Partner Logos -->
+      <div class="mt-4 text-center">
+        <p class="mb-3" style="font-weight: 600; color: var(--text-medium);">Supported by health initiatives around the globe:</p>
+        <div style="display:flex; justify-content:center; gap:2rem; flex-wrap:wrap; opacity: 0.6;">
+          <h4 style="font-family:'Inter',sans-serif; color:#2C2C2C;">Department of Health</h4>
+          <h4 style="font-family:'Inter',sans-serif; color:#FF1493;">Project Red Ribbon</h4>
+          <h4 style="font-family:'Inter',sans-serif; color:#2C2C2C;">HIV/AIDS Response Center</h4>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h4>🩷 Healing Beyond Stigma</h4>
+          <p>A nursing student advocacy project dedicated to HIV/AIDS education and destigmatization.</p>
+        </div>
+        <div class="footer-links">
+          <h5>Pages</h5>
+          <a href="index.html">Home</a>
+          <a href="content.html">Infographics & Content</a>
+          <a href="authors.html">About Authors</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 <span>Healing Beyond Stigma</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
